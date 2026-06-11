@@ -1,0 +1,4 @@
+# golangci-lint v2 — deliberately the default linter set (errcheck, govet,
+# staticcheck, ineffassign, unused). Threshold is ZERO: any issue fails CI.
+# Same gate family as the other Nivorbit Go repos (orbtrace-redis-otlp-exporter).
+version: "2"
