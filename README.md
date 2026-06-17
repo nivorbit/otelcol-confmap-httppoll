@@ -70,5 +70,5 @@ Version compatibility: built and tested against
 ## License
 
 Apache-2.0. Maintained by [Nivorbit](https://nivorbit.com) for
-[Orbtrace](https://orbtrace.io); contributions welcome. We are happy to
+[Orbtrace](https://orbtrace.com); contributions welcome. We are happy to
 upstream this if the Collector maintainers want it.
